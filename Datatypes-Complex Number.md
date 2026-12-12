@@ -24,8 +24,11 @@ print(x.imag)
 ```
 
 ## Output
-
-<img width="1152" height="864" alt="a5a1a1cd-fdf0-4721-bcb8-de23be8bce74" src="https://github.com/user-attachments/assets/85a47eaa-9c69-498c-ae25-f35d3b22c53e" />
+```
+(3+4j)
+3.0
+4.0
+```
 
 ## Result
 Thus, the Python program to create a complex number from two user-input integers and display its real and imaginary parts was successfully executed and verified.
