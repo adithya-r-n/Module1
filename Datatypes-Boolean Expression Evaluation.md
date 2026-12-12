@@ -27,7 +27,11 @@ print("c:", c)
 print("d:", d)
 ```
 ## Output
-<img width="1152" height="864" alt="d2a93556-6324-4eb0-b5c8-6d4bcec68a13" src="https://github.com/user-attachments/assets/59471047-d5e2-4481-8a9a-e481c7c82649" />
-
+```
+a is False
+b is True
+c: 2
+d: 9
+```
 ## Result
 Thus, the Python program evaluating boolean and arithmetic expressions involving `True` and `False` was successfully executed and the output was verified.
